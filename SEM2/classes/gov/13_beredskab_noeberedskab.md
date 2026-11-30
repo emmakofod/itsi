@@ -251,7 +251,9 @@ Every asset with a BCP must have it tested. The report summarises:
 
 ### Awareness campaigns
 - **Purpose:** background – why, and what do we want to achieve?
-- **S.M.A.R.T.:** measure before and after the campaign and document the effect (e.g. count unlocked computers before and after)
+- **S.M.A.R.T.:** SPECIFIC, MEASURABLE, ACHIEVABLE, RELEVANT, TIME-BOUND – measure before and after the campaign and document the effect (e.g. count unlocked computers before and after)
+    EX : Bad goal: "Make employees lock their computers."
+SMART goal: "Reduce the number of unlocked, unattended computers (S) from 40 to under 10 per spot-check (M), with a campaign plus a reminder email (A), because unlocked PCs are a risk to GDPR data (R), by the end of Q2 (T)."
 - **Plan B** if no effect (e.g. mandatory profiles that activate the screensaver after 3 minutes)
 
 ### Action plans – goals for the coming year
